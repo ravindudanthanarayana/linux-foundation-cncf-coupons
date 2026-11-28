@@ -1,6 +1,6 @@
-# Linux Foundation Coupons and Certification Discounts (November 2026)
+# Linux Foundation & CNCF Certification Coupons and Discounts (November 2026)
 
-A community-maintained directory of **Linux Foundation coupon codes**, **certification discounts** and **exam voucher** offers for KCNA, KCSA, CKA, CKAD, CKS, LFCS and other Linux Foundation and CNCF certifications.
+A community-maintained directory of **Linux Foundation and CNCF coupon codes**, **certification discounts** and **exam voucher** offers for KCNA, KCSA, CKA, CKAD, CKS, LFCS and other Linux Foundation and CNCF certifications.
 
 Each code is checked against official Linux Foundation pages before it is marked as verified. Codes we can't confirm are labelled **unverified**, and codes that have ended are moved to the [coupon history archive](docs/coupon-history.md). All coupon data lives in a single file, [`data/coupons.json`](data/coupons.json), which is validated automatically on every pull request.
 
