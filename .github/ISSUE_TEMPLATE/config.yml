@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official Linux Foundation certification support
+    url: https://training.linuxfoundation.org/certification-catalog/
+    about: For problems with your exam, account or purchase, contact the Linux Foundation directly. This project can't help with orders.

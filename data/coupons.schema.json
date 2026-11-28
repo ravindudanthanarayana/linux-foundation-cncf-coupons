@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Linux Foundation coupon directory",
+  "description": "Schema for data/coupons.json. The validator in scripts/validate_coupons.py enforces these rules plus cross-field checks.",
+  "type": "object",
+  "required": ["last_updated", "coupons"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "last_updated": { "$ref": "#/$defs/date" },
+    "coupons": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/coupon" }
+    }
+  },
+  "$defs": {
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO 8601 date (YYYY-MM-DD)."
+    },
+    "nullableDate": {
+      "oneOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }]
+    },
+    "coupon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "code", "promotion", "applies_to", "certifications", "discount",
+        "starts", "expires", "period", "date_confidence", "status",
+        "source_type", "source_url", "last_verified", "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Unique, lowercase, hyphenated identifier (promotion slug + code slug)."
+        },
+        "code": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]{3,40}$",
+          "description": "The coupon code exactly as entered at checkout."
+        },
+        "promotion": { "type": "string", "minLength": 3 },
+        "applies_to": { "type": "string", "minLength": 3 },
+        "certifications": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 2 },
+          "uniqueItems": true,
+          "description": "Certification acronyms this code applies to. Empty when the code is not exam-specific (e.g. courses, subscriptions, events)."
+        },
+        "discount": { "type": "string", "minLength": 2 },
+        "starts": { "$ref": "#/$defs/nullableDate" },
+        "expires": { "$ref": "#/$defs/nullableDate" },
+        "period": {
+          "oneOf": [
+            { "type": "string", "pattern": "^\\d{4}(-\\d{2})?$" },
+            { "type": "null" }
+          ],
+          "description": "Year or year-month the promotion ran (YYYY or YYYY-MM). Used for the history archive."
+        },
+        "date_confidence": {
+          "enum": ["exact", "approximate", "unknown"],
+          "description": "exact = dates published by an official or primary source; approximate = inferred (e.g. from the code name); unknown = no date information."
+        },
+        "status": {
+          "enum": ["verified-active", "unverified", "expired"]
+        },
+        "source_type": {
+          "enum": ["official", "third-party", "community"],
+          "description": "official = a Linux Foundation / CNCF / LF project page; third-party = a publisher or partner site; community = a contributor report with no public source."
+        },
+        "source_url": {
+          "oneOf": [
+            { "type": "string", "pattern": "^https://" },
+            { "type": "null" }
+          ]
+        },
+        "last_verified": { "$ref": "#/$defs/nullableDate" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

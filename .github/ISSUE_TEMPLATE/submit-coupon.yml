@@ -1,0 +1,95 @@
+name: Submit a coupon
+description: Suggest a public Linux Foundation coupon code, certification discount or exam voucher offer.
+title: "[Coupon]: "
+labels: ["coupon-submission", "needs-verification"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing. Please submit only **public, authorized** codes that have a source link.
+        Private, employee-only, single-use or leaked codes will be closed. See [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md).
+  - type: input
+    id: code
+    attributes:
+      label: Coupon code
+      description: Exactly as entered at checkout.
+      placeholder: e.g. ABC123
+    validations:
+      required: true
+  - type: dropdown
+    id: certifications
+    attributes:
+      label: Certifications or products
+      description: Select every option the code applies to.
+      multiple: true
+      options:
+        - All / sitewide
+        - KCNA
+        - KCSA
+        - CKA
+        - CKAD
+        - CKS
+        - CKNE
+        - LFCS
+        - Kubestronaut / Golden Kubestronaut bundles
+        - Other certification bundles
+        - E-learning courses
+        - Instructor-led training
+        - THRIVE-ONE subscription
+        - FinOps certifications
+        - Events (KubeCon, Open Source Summit, etc.)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: discount
+    attributes:
+      label: Discount
+      description: Percentage or amount, exactly as stated by the source.
+      placeholder: e.g. 30% or $100 off
+    validations:
+      required: true
+  - type: input
+    id: expires
+    attributes:
+      label: Expiration date
+      description: YYYY-MM-DD and time zone if published. Leave blank if unknown; please don't guess.
+      placeholder: e.g. 2026-12-31 23:59 UTC
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL
+      description: An official Linux Foundation, CNCF or LF project page is preferred. Please don't use affiliate or shortened links.
+      placeholder: https://training.linuxfoundation.org/...
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source type
+      options:
+        - Official Linux Foundation / CNCF / LF project page
+        - Third-party publisher or partner site
+        - Other public source
+    validations:
+      required: true
+  - type: input
+    id: tested
+    attributes:
+      label: Date you tested it (optional)
+      description: If you applied the code at checkout, when did you do it, and did it show the discount?
+      placeholder: e.g. 2026-11-28, showed 50% off CKA
+  - type: textarea
+    id: notes
+    attributes:
+      label: Restrictions or notes
+      description: Exclusions, minimum purchase, region limits, "not combinable", and so on.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: This code is publicly available and isn't private, leaked, employee-only or single-use.
+          required: true
+        - label: I haven't invented or guessed any of the details above.
+          required: true

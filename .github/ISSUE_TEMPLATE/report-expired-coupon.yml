@@ -1,0 +1,53 @@
+name: Report an expired or broken coupon
+description: Tell us a listed Linux Foundation coupon code no longer works or has wrong details.
+title: "[Expired]: "
+labels: ["expired-coupon"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the list accurate. Please don't include personal or payment information, or screenshots that show it.
+  - type: input
+    id: code
+    attributes:
+      label: Coupon code
+      placeholder: e.g. BFCM26CC
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product you tried it on
+      placeholder: e.g. CKA exam only, CKA + CKAD bundle
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date and time you tried it
+      placeholder: e.g. 2026-12-05 10:00 UTC
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What happened?
+      options:
+        - Code rejected as invalid or expired
+        - Code applied but gave a different discount
+        - Code doesn't apply to the product listed
+        - Source link is broken or no longer mentions the code
+        - Other incorrect details
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: The exact error message, the discount you saw, or a link that shows the promotion ended.
+  - type: input
+    id: evidence
+    attributes:
+      label: Public evidence (optional)
+      description: For example, an official page stating the end date.
+      placeholder: https://training.linuxfoundation.org/...
