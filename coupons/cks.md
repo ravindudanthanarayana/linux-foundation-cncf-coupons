@@ -15,7 +15,7 @@ The **Certified Kubernetes Security Specialist (CKS)** is an advanced, hands-on 
 | `BFCM26BUN` | 60% | CKA + CKS: $825 → $330 · KCSA + CKS: $645 → $258 · CKA + CKAD + CKS: $1245 → $498 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 | `BFCM26PBUN` | 60% | CKA + CKS + 2 companion courses: $1290 → $516 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 
-Unverified partner codes are listed in the [main README](../README.md#unverified-community-and-partner-codes).
+Unverified partner codes are listed in the [main README](../README.md#other-linux-foundation-coupon-codes).
 
 ## CKS Exam Facts
 

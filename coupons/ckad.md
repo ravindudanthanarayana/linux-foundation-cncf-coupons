@@ -13,7 +13,7 @@ The **Certified Kubernetes Application Developer (CKAD)** is a hands-on exam for
 | `BFCM26PBUN` | 60% | CKA + CKAD + 2 companion courses: $1290 → $516 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 | `BFCM26K8S` | 50% | CKAD to Kubestronaut Upgrade Bundle (for existing CKAD holders): $1645 → $823 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 
-Unverified partner codes are listed in the [main README](../README.md#unverified-community-and-partner-codes).
+Unverified partner codes are listed in the [main README](../README.md#other-linux-foundation-coupon-codes).
 
 ## CKAD Exam Facts
 

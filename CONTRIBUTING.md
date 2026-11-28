@@ -73,7 +73,7 @@ Codes are never deleted when they expire. Change `status` to `expired` instead.
 
 The README and the pages in [`coupons/`](coupons/) are written by hand. When you add or change a **verified-active** code:
 
-1. Add it to the [Active coupon codes](README.md#active-linux-foundation-coupon-codes) table in `README.md`. The validator fails if a verified-active code is missing from the README.
+1. Add it to the current-sale table at the top of `README.md`. The validator fails if a verified-active code is missing from the README.
 2. Update the matching certification pages in `coupons/` (`kcna.md`, `kcsa.md`, `cka.md`, `ckad.md`, `cks.md`, `bundles.md`).
 3. Update the **Last verified** dates you touched.
 

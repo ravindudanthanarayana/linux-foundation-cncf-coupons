@@ -3,7 +3,7 @@
 This page lists **past Linux Foundation coupon codes** and promotions. It is a record of when the Linux Foundation has run sales on certifications such as KCNA, KCSA, CKA, CKAD and CKS, and how big the discounts were.
 
 > [!CAUTION]
-> **Every code on this page has expired.** These codes are kept for reference only and won't work at checkout. For current offers, see [active Linux Foundation coupon codes](../README.md#active-linux-foundation-coupon-codes).
+> **Every code on this page has expired.** These codes are kept for reference only and won't work at checkout. For current offers, see [active Linux Foundation coupon codes](../README.md).
 
 ## About This Data
 
@@ -31,7 +31,7 @@ Past patterns don't guarantee future sales.
 
 ## Black Friday & Cyber Week 2026 (current, verified)
 
-For reference, the current verified promotion runs from 2026-11-27 to 2026-12-04, with codes `BFCM26CC` (50% off individual certifications) and `BFCM26BUN` (60% off bundles). After 2026-12-04 these entries will move to this page. See the [active coupons list](../README.md#active-linux-foundation-coupon-codes) for details.
+For reference, the current verified promotion runs from 2026-11-27 to 2026-12-04, with codes `BFCM26CC` (50% off individual certifications) and `BFCM26BUN` (60% off bundles). After 2026-12-04 these entries will move to this page. See the [active coupons list](../README.md) for details.
 
 ## Expired Coupons by Year
 

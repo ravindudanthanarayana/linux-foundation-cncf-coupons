@@ -13,7 +13,7 @@ The **Certified Kubernetes Administrator (CKA)** is the Linux Foundation and CNC
 | `BFCM26PBUN` | 60% | CKA + CKAD + 2 companion courses: $1290 → $516 · CKA + CKS + 2 companion courses: $1290 → $516 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 | No code needed | Up to 65% | CKA + THRIVE-ONE Annual: $516 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 
-Unverified partner codes (for example `BFCM26CCCT`) are listed in the [main README](../README.md#unverified-community-and-partner-codes).
+Unverified partner codes (for example `BFCM26CCCT`) are listed in the [main README](../README.md#other-linux-foundation-coupon-codes).
 
 ## CKA Exam Facts
 

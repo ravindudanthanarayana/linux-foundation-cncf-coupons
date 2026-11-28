@@ -15,7 +15,7 @@ Answers to common questions about **Linux Foundation coupon codes**, **certifica
 
 ### Where can I find the latest Linux Foundation coupon code?
 
-The [active coupons section](../README.md#active-linux-foundation-coupon-codes) of this repository lists codes confirmed on official Linux Foundation pages. Each one shows its source and the date it was last checked. Official promotions are also announced on the [Linux Foundation Training blog](https://training.linuxfoundation.org/blog/).
+The [active coupons section](../README.md) of this repository lists codes confirmed on official Linux Foundation pages. Each one shows its source and the date it was last checked. Official promotions are also announced on the [Linux Foundation Training blog](https://training.linuxfoundation.org/blog/).
 
 ### What is the biggest Linux Foundation discount of the year?
 
@@ -37,7 +37,7 @@ The Linux Foundation publishes **official codes** (for example `BFCM26CC`) on it
 
 ### How do I apply a Linux Foundation coupon code?
 
-Add the exam or bundle to your cart on [training.linuxfoundation.org](https://training.linuxfoundation.org/certification-catalog/), enter the code in the coupon/promo code field at checkout, click **Apply**, and check that the discounted total appears before you pay. Step-by-step instructions are in [How to Redeem](../README.md#how-to-redeem-a-linux-foundation-coupon).
+Add the exam or bundle to your cart on [training.linuxfoundation.org](https://training.linuxfoundation.org/certification-catalog/), enter the code in the coupon/promo code field at checkout, click **Apply**, and check that the discounted total appears before you pay. Step-by-step instructions are in [How to Redeem](../README.md#how-to-use-a-coupon).
 
 ### Why isn't my coupon code working?
 

@@ -1,6 +1,6 @@
 # Linux Foundation Certifications Guide: KCNA, KCSA, CKA, CKAD, CKS and More
 
-This guide gives an overview of the most popular **Linux Foundation certifications**: what each one covers, who it is for, and a sensible order to take them in. To save money on any of them, see the [current Linux Foundation coupon codes](../README.md#active-linux-foundation-coupon-codes).
+This guide gives an overview of the most popular **Linux Foundation certifications**: what each one covers, who it is for, and a sensible order to take them in. To save money on any of them, see the [current Linux Foundation coupon codes](../README.md).
 
 *Facts marked with a source were checked on 2026-11-28 against official Linux Foundation pages. Exam details change, so always confirm on the official page before you register.*
 

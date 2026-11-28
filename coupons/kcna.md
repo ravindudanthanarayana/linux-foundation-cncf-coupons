@@ -12,7 +12,7 @@ The **Kubernetes and Cloud Native Associate (KCNA)** is the Linux Foundation and
 | `BFCM26BUN` | 60% | KCNA + KCSA bundle: $425 → $170 · KCNA + CKA bundle: $645 → $258 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 | `BFCM26K8S` | 50% | Kubestronaut Bundle (includes KCNA): $1995 → $998 | 2026-12-04 23:59 UTC | ✅ Verified ([source](https://training.linuxfoundation.org/cyber-week-2026/)) |
 
-Unverified partner codes are listed in the [main README](../README.md#unverified-community-and-partner-codes).
+Unverified partner codes are listed in the [main README](../README.md#other-linux-foundation-coupon-codes).
 
 ## KCNA Exam Facts
 
