@@ -8,6 +8,10 @@ Looking for the latest **Linux Foundation coupon codes**? This page lists curren
 
 ## 🔥 [Up to 65% OFF] Linux Foundation Black Friday & Cyber Monday Sale (Live)
 
+<a href="https://training.linuxfoundation.org/cyber-week-2026/"><img src="assets/linux-foundation-black-friday-2026.png" alt="Linux Foundation Black Friday 2026 sale: save up to 65% on certifications including CKA, CKS, CKNE, MCPA, PyTorch and Secure AI Associate. Offer ends December 4." width="738"></a>
+
+<sub>Image: The Linux Foundation. Click to open the official sale page.</sub>
+
 The yearly Linux Foundation Black Friday & Cyber Week sale is live until **December 4, 2026 (23:59 UTC)**.
 
 > [!IMPORTANT]
